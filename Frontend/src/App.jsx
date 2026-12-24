@@ -1,6 +1,16 @@
-import React from 'react';
+import { Routes, Route } from 'react-router-dom';
 import Heropage from './pages/Heropage';
+import Register from './pages/Register';
+import Dashboard from './pages/Dashboard';
+import Leaderboard from './pages/Leaderboard';
 
 export default function App() {
-  return <Heropage />;
+  return (
+    <Routes>
+      <Route path="/" element={<Heropage />} />
+      <Route path="/register" element={<Register />} />
+      <Route path="/dashboard" element={<Dashboard />} />
+      <Route path="/leaderboard" element={<Leaderboard />} />
+    </Routes>
+  );
 }

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-export default function CTAButton({ children, variant = 'primary', onClick }) {
+export default function CTAButton({ children, variant = 'primary', onClick, type = 'button', style }) {
   const [isHovered, setIsHovered] = useState(false);
   const [isPressed, setIsPressed] = useState(false);
 
@@ -19,6 +19,7 @@ export default function CTAButton({ children, variant = 'primary', onClick }) {
     textTransform: 'uppercase',
     display: 'inline-flex',
     alignItems: 'center',
+    justifyContent: 'center',
     gap: '8px',
     transition: 'all 0.2s cubic-bezier(0.4, 0, 0.2, 1)',
     transform: isPressed
@@ -31,11 +32,13 @@ export default function CTAButton({ children, variant = 'primary', onClick }) {
         ? '0 0 20px rgba(255, 230, 0, 0.5), 0 4px 12px rgba(0, 0, 0, 0.3)'
         : '0 0 15px rgba(255, 255, 255, 0.2), 0 4px 12px rgba(0, 0, 0, 0.3)'
       : 'none',
-    borderColor: !isPrimary && isHovered ? 'var(--accent-yellow)' : undefined
+    borderColor: !isPrimary && isHovered ? 'var(--accent-yellow)' : undefined,
+    ...style
   };
 
   return (
     <button
+      type={type}
       style={buttonStyle}
       onClick={onClick}
       onMouseEnter={() => setIsHovered(true)}
