@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import CTAButton from './CTAButton';
 
 const PREVIEW_ROWS = [
@@ -13,6 +14,7 @@ const BRANCHES = ['ALL', 'CSE', 'IT', 'ECE'];
 
 export default function LeaderboardPreview() {
   const [branch, setBranch] = useState('ALL');
+  const navigate = useNavigate();
 
   const filteredRows = PREVIEW_ROWS
     .filter((row) => branch === 'ALL' || row.branch === branch)
@@ -107,7 +109,7 @@ export default function LeaderboardPreview() {
         <span style={styles.bottomNote}>
           Showing sample preview rows. Connect your profile to appear on the real campus board.
         </span>
-        <CTAButton variant="secondary">EXPLORE FULL LEADERBOARD</CTAButton>
+        <CTAButton variant="secondary" onClick={() => navigate('/leaderboard')}>EXPLORE FULL LEADERBOARD</CTAButton>
       </div>
     </section>
   );

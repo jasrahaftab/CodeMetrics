@@ -1,7 +1,9 @@
-import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import CTAButton from './CTAButton';
 
 export default function FinalCTA() {
+  const navigate = useNavigate();
+
   return (
     <>
       <section style={styles.ctaSection}>
@@ -16,8 +18,8 @@ export default function FinalCTA() {
             rating jump, and streak from one clean developer dashboard.
           </p>
           <div style={styles.buttonRow}>
-            <CTAButton variant="primary">CREATE FREE ACCOUNT</CTAButton>
-            <CTAButton variant="secondary">VIEW LEADERBOARD</CTAButton>
+            <CTAButton variant="primary" onClick={() => navigate('/register')}>CREATE FREE ACCOUNT</CTAButton>
+            <CTAButton variant="secondary" onClick={() => navigate('/leaderboard')}>VIEW LEADERBOARD</CTAButton>
           </div>
         </div>
       </section>

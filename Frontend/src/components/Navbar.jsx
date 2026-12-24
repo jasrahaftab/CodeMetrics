@@ -1,10 +1,12 @@
-import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import CTAButton from './CTAButton';
 
 export default function Navbar() {
+  const navigate = useNavigate();
+
   return (
     <nav style={styles.navbar}>
-      <div style={styles.logoGroup}>
+      <div style={styles.logoGroup} onClick={() => navigate('/')}>
         <span style={styles.logoSymbol}>&gt;_</span>
         <span style={styles.logoText}>CODEMETRICS</span>
         <div style={styles.statusPill}>
@@ -13,8 +15,8 @@ export default function Navbar() {
         </div>
       </div>
       <div style={styles.navActions}>
-        <CTAButton variant="secondary">LOGIN</CTAButton>
-        <CTAButton variant="primary">CONNECT</CTAButton>
+        <CTAButton variant="secondary" onClick={() => navigate('/register')}>LOGIN</CTAButton>
+        <CTAButton variant="primary" onClick={() => navigate('/register')}>CONNECT</CTAButton>
       </div>
     </nav>
   );
@@ -27,7 +29,7 @@ const styles = {
     alignItems: 'center',
     padding: '10px 0 35px 0'
   },
-  logoGroup: { display: 'flex', alignItems: 'center', gap: '10px' },
+  logoGroup: { display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer' },
   logoSymbol: { color: 'var(--accent-yellow)', fontWeight: 'bold', fontSize: '22px' },
   logoText: { color: 'var(--text-primary)', fontWeight: '900', fontSize: '20px', letterSpacing: '1px' },
   statusPill: {

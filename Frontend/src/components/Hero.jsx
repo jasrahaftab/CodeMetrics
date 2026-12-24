@@ -1,9 +1,11 @@
-import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import CTAButton from './CTAButton';
 import StatsCard from './StatsCard';
 import PlatformCard from './PlatformCard';
 
 export default function Hero() {
+  const navigate = useNavigate();
+
   return (
     <section>
       <div style={styles.heroGrid}>
@@ -20,8 +22,8 @@ export default function Hero() {
           </p>
 
           <div style={styles.buttonRow}>
-            <CTAButton variant="primary">LAUNCH DASHBOARD</CTAButton>
-            <CTAButton variant="secondary">VIEW LEADERBOARD</CTAButton>
+            <CTAButton variant="primary" onClick={() => navigate('/dashboard')}>LAUNCH DASHBOARD</CTAButton>
+            <CTAButton variant="secondary" onClick={() => navigate('/leaderboard')}>VIEW LEADERBOARD</CTAButton>
           </div>
 
           <ul style={styles.featureList}>
