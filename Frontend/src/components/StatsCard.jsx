@@ -18,7 +18,7 @@ export default function StatsCard() {
       <div style={styles.terminalBody}>
         <div style={styles.codeLine}><span style={styles.keyword}>const</span> <span style={styles.variable}>devMetrics</span> = &#123;</div>
         <div style={styles.indentLine}>
-          <span style={styles.key}>handle:</span> <span style={styles.string}>"matrix_ninja"</span>,
+          <span style={styles.key}>handle:</span> <span style={styles.string}>"metrics_ninja"</span>,
         </div>
         <div style={styles.indentLine}>
           <span style={styles.key}>globalRank:</span> <span style={styles.number}>342</span>,

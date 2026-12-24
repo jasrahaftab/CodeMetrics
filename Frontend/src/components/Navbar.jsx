@@ -6,7 +6,7 @@ export default function Navbar() {
     <nav style={styles.navbar}>
       <div style={styles.logoGroup}>
         <span style={styles.logoSymbol}>&gt;_</span>
-        <span style={styles.logoText}>CODEMATRIX</span>
+        <span style={styles.logoText}>CODEMETRICS</span>
         <div style={styles.statusPill}>
           <span style={styles.statusDot}></span>
           SYSTEM READY

@@ -12,7 +12,7 @@ export default function Hero() {
           <div style={styles.tagline}>| LIVE DATA AGGREGATOR DETECTED</div>
           <h1 style={styles.mainTitle}>
             DOMINATE THE<br />
-            <span style={styles.yellowGlowText}>CODE MATRIX</span>
+            <span style={styles.yellowGlowText}>CODE METRICS</span>
           </h1>
           <p style={styles.description}>
             One screen to rule them all. Synchronize your stats, analyze real-time performance,
@@ -33,7 +33,7 @@ export default function Hero() {
 
           <div style={styles.bottomStatsBar}>
             <span>ACTIVE DEVELOPERS: <strong style={{ color: '#fff' }}>14,289</strong></span>
-            <span>MATRIX ACCURACY: <strong style={{ color: 'var(--accent-yellow)' }}>98.4%</strong></span>
+            <span>METRICS ACCURACY: <strong style={{ color: 'var(--accent-yellow)' }}>98.4%</strong></span>
             <span>UNIVERSITY LEADERBOARDS: <strong style={{ color: 'var(--accent-green)' }}>ONLINE</strong></span>
           </div>
         </div>
